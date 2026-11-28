@@ -1,0 +1,503 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JanSetu | Citizen Grievance Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- TOP INFORMATION BAR -->
+    <div class="topbar">
+        <div class="container topbar-inner">
+            <span>● Citizen Service Portal</span>
+            <span>Transparent Governance | Citizen First</span>
+        </div>
+    </div>
+
+    <!-- NAVIGATION BAR -->
+    <header class="header">
+        <div class="container nav-container">
+
+            <a href="#home" class="logo">
+                <span class="logo-icon">J</span>
+                <span>
+                    <strong>JanSetu</strong>
+                    <small>Citizen Grievance Portal</small>
+                </span>
+            </a>
+
+            <button class="menu-btn" id="menuBtn">☰</button>
+
+            <nav id="navbar">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#submit">Register Complaint</a>
+                <a href="#track">Track Status</a>
+                <a href="#submit" class="nav-button">
+                    Get Started ↗
+                </a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+
+            <div class="hero-text">
+
+                <span class="eyebrow">
+                    YOUR CITY. YOUR VOICE.
+                </span>
+
+                <h1>
+                    A Better City Begins
+                    With <span>Your Voice.</span>
+                </h1>
+
+                <p>
+                    Report neighbourhood problems, connect with
+                    the right ward officer and track your civic
+                    complaints through one unified platform.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#submit" class="primary-btn">
+                        Register a Complaint →
+                    </a>
+
+                    <a href="#track" class="secondary-btn">
+                        Track Complaint ↗
+                    </a>
+                </div>
+
+                <div class="trust-text">
+                    ✓ Transparent. Accountable. Citizen First.
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-circle"></div>
+
+                <div class="dashboard-card">
+
+                    <div class="dashboard-heading">
+                        <span>CITIZEN SERVICE DESK</span>
+                        <span class="online">● ONLINE</span>
+                    </div>
+
+                    <div class="city-art">
+                        <div class="sun"></div>
+
+                        <div class="building building-one"></div>
+                        <div class="building building-two"></div>
+                        <div class="building building-three"></div>
+
+                        <div class="road"></div>
+                    </div>
+
+                    <div class="dashboard-footer">
+                        <div>
+                            <small>ONE UNIFIED PORTAL</small>
+                            <h3>Many Civic Solutions</h3>
+                        </div>
+                        <span class="arrow-circle">↗</span>
+                    </div>
+
+                </div>
+
+                <div class="floating-card">
+                    ✓ Easy Complaint Registration
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- HIGHLIGHTS -->
+    <section class="highlights">
+        <div class="container highlight-grid">
+
+            <div>
+                <span>◎</span>
+                <div>
+                    <strong>One Portal</strong>
+                    <small>All civic complaints</small>
+                </div>
+            </div>
+
+            <div>
+                <span>⌁</span>
+                <div>
+                    <strong>Smart Routing</strong>
+                    <small>Right ward officer</small>
+                </div>
+            </div>
+
+            <div>
+                <span>◷</span>
+                <div>
+                    <strong>72-Hour Escalation</strong>
+                    <small>For unresolved issues</small>
+                </div>
+            </div>
+
+            <div>
+                <span>✓</span>
+                <div>
+                    <strong>Citizen First</strong>
+                    <small>Transparent process</small>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="section" id="services">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="eyebrow">OUR CIVIC SERVICES</span>
+                <h2>Everyday Issues.<br>
+                    <span>Clear Solutions.</span>
+                </h2>
+                <p>
+                    Select your neighbourhood issue and report it
+                    to the concerned department.
+                </p>
+            </div>
+
+            <div class="service-grid">
+
+                <div class="service-card">
+                    <div class="service-icon">♻</div>
+                    <h3>Sanitation</h3>
+                    <p>Garbage overflow and waste collection problems.</p>
+                    <button data-category="Sanitation">
+                        Report Issue →
+                    </button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">⌁</div>
+                    <h3>Roads</h3>
+                    <p>Damaged roads, potholes and streetlights.</p>
+                    <button data-category="Roads">
+                        Report Issue →
+                    </button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">≋</div>
+                    <h3>Drainage</h3>
+                    <p>Blocked drains and sewage overflow.</p>
+                    <button data-category="Drainage">
+                        Report Issue →
+                    </button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">⌂</div>
+                    <h3>Encroachment</h3>
+                    <p>Illegal commercial use of public spaces.</p>
+                    <button data-category="Encroachment">
+                        Report Issue →
+                    </button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">♧</div>
+                    <h3>Stray Animals</h3>
+                    <p>Stray animal concerns in your locality.</p>
+                    <button data-category="Stray Animals">
+                        Report Issue →
+                    </button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">◖</div>
+                    <h3>Noise</h3>
+                    <p>Excessive noise affecting neighbourhoods.</p>
+                    <button data-category="Noise">
+                        Report Issue →
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPLAINT REGISTRATION -->
+    <section class="complaint-section" id="submit">
+
+        <div class="container complaint-layout">
+
+            <div class="complaint-info">
+
+                <span class="eyebrow light">
+                    TAKE THE FIRST STEP
+                </span>
+
+                <h2>
+                    Let Your Voice<br>
+                    <span>Make a Difference.</span>
+                </h2>
+
+                <p>
+                    Register your civic grievance with a few
+                    simple details. Your complaint will be
+                    assigned a unique tracking number.
+                </p>
+
+                <div class="steps">
+
+                    <div>
+                        <span>01</span>
+                        <p>
+                            <strong>Register Complaint</strong>
+                            <small>Describe your neighbourhood issue.</small>
+                        </p>
+                    </div>
+
+                    <div>
+                        <span>02</span>
+                        <p>
+                            <strong>Get Tracking ID</strong>
+                            <small>Receive your unique complaint number.</small>
+                        </p>
+                    </div>
+
+                    <div>
+                        <span>03</span>
+                        <p>
+                            <strong>Track Resolution</strong>
+                            <small>Check your complaint progress.</small>
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="form-card">
+
+                <span class="eyebrow">CITIZEN GRIEVANCE FORM</span>
+                <h3>Register a Complaint</h3>
+
+                <form id="complaintForm">
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="ward">Ward Number *</label>
+
+                            <select id="ward" required>
+                                <option value="">Select Ward</option>
+                                <option>Ward 01</option>
+                                <option>Ward 02</option>
+                                <option>Ward 03</option>
+                                <option>Ward 04</option>
+                                <option>Ward 05</option>
+                                <option>Ward 06</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="category">Category *</label>
+
+                            <select id="category" required>
+                                <option value="">Select Category</option>
+                                <option>Sanitation</option>
+                                <option>Roads</option>
+                                <option>Drainage</option>
+                                <option>Encroachment</option>
+                                <option>Stray Animals</option>
+                                <option>Noise</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+                        <label for="location">Complaint Location *</label>
+                        <input type="text" id="location"
+                            placeholder="Enter area or nearby landmark"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="description">Complaint Description *</label>
+                        <textarea id="description" rows="4"
+                            minlength="15"
+                            placeholder="Describe your problem..."
+                            required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="citizenName">Citizen Name *</label>
+                        <input type="text" id="citizenName"
+                            placeholder="Enter your name"
+                            required>
+                    </div>
+
+                    <button type="submit" class="primary-btn submit-btn">
+                        Submit Grievance →
+                    </button>
+
+                    <p class="form-note">
+                        Demo project: Information is saved only
+                        in this browser.
+                    </p>
+
+                    <div id="formMessage" aria-live="polite"></div>
+
+                </form>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TRACKING SECTION -->
+    <section class="section tracking-section" id="track">
+
+        <div class="container tracking-layout">
+
+            <div class="tracking-info">
+
+                <span class="eyebrow">COMPLAINT TRACKING</span>
+
+                <h2>
+                    Your Complaint.<br>
+                    <span>Every Step Visible.</span>
+                </h2>
+
+                <p>
+                    Enter your grievance tracking ID to check
+                    your complaint status and assigned officer.
+                </p>
+
+                <form id="trackForm" class="track-form">
+
+                    <input type="text" id="trackingId"
+                        placeholder="Enter tracking ID"
+                        required>
+
+                    <button type="submit">→</button>
+
+                </form>
+
+                <p class="sample-text">
+                    Try sample ID:
+                    <button type="button" id="sampleId">
+                        JS-2026-1042
+                    </button>
+                </p>
+
+                <div id="trackResult" aria-live="polite"></div>
+
+            </div>
+
+            <!-- CITIZEN RIGHTS CHARTER -->
+            <div class="timeline-card">
+
+                <span class="eyebrow">CITIZEN RIGHTS CHARTER</span>
+
+                <h3>Time-Bound Service</h3>
+
+                <p>Expected grievance resolution journey.</p>
+
+                <div class="timeline">
+
+                    <div class="timeline-item completed">
+                        <span>✓</span>
+                        <div>
+                            <strong>Complaint Registered</strong>
+                            <small>Unique tracking ID generated</small>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item completed">
+                        <span>✓</span>
+                        <div>
+                            <strong>Assigned to Ward Officer</strong>
+                            <small>Complaint routed to department</small>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <span>03</span>
+                        <div>
+                            <strong>Resolution Update</strong>
+                            <small>Garbage complaints: target within 24 hours</small>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <span>04</span>
+                        <div>
+                            <strong>Complaint Escalation</strong>
+                            <small>After 72 hours if unresolved</small>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="notice">
+                    Academic prototype. Timelines are illustrative,
+                    not official municipal service commitments.
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- BOTTOM CALL TO ACTION -->
+    <section class="cta">
+        <div class="container cta-content">
+            <div>
+                <span>YOUR CITY. YOUR RESPONSIBILITY.</span>
+                <h2>Let's Build a Better Neighbourhood.</h2>
+            </div>
+
+            <a href="#submit" class="light-btn">
+                Register Now →
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-content">
+
+            <div class="footer-logo">
+                <strong>JanSetu</strong>
+                <small>Citizen Grievance Portal</small>
+            </div>
+
+            <p>
+                A student-built frontend prototype for
+                citizen-friendly local governance.
+            </p>
+
+            <span>© 2026 JanSetu | Academic Project</span>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1043 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #183448;
+    background: #ffffff;
+}
+
+:root {
+    --navy: #102d42;
+    --blue: #1b435b;
+    --orange: #e99552;
+    --grey: #788991;
+    --light: #f4f6f5;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+
+/* ==================================
+   2. TOP BAR
+================================== */
+
+.topbar {
+    background: var(--navy);
+    color: #d8e2e7;
+    font-size: 11px;
+    padding: 10px 0;
+}
+
+.topbar-inner {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+/* ==================================
+   3. NAVIGATION
+================================== */
+
+.header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px #102d4210;
+}
+
+.nav-container {
+    min-height: 78px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 42px;
+    height: 42px;
+    background: var(--navy);
+    color: white;
+    display: grid;
+    place-items: center;
+    border-radius: 9px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo strong {
+    display: block;
+    font-size: 23px;
+    color: var(--navy);
+}
+
+.logo small {
+    font-size: 10px;
+    color: var(--grey);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+nav a {
+    font-size: 12px;
+    font-weight: bold;
+    color: #536a76;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--orange);
+}
+
+.nav-button {
+    background: var(--navy);
+    color: white;
+    padding: 13px 18px;
+    border-radius: 5px;
+}
+
+.nav-button:hover {
+    background: var(--blue);
+    color: white;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--navy);
+    font-size: 25px;
+}
+
+
+/* ==================================
+   4. HERO SECTION
+================================== */
+
+.hero {
+    background: #f2f5f3;
+    padding: 85px 0;
+    overflow: hidden;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.eyebrow {
+    color: #648273;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.13;
+    color: var(--navy);
+    margin: 22px 0;
+}
+
+.hero h1 span,
+.section-heading h2 span,
+.complaint-info h2 span,
+.tracking-info h2 span {
+    color: var(--orange);
+}
+
+.hero-text > p,
+.complaint-info > p,
+.tracking-info > p {
+    color: var(--grey);
+    line-height: 1.9;
+    font-size: 13px;
+    max-width: 450px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.primary-btn {
+    display: inline-block;
+    background: var(--navy);
+    color: white;
+    border: none;
+    padding: 15px 21px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: #27566c;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    color: var(--navy);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.trust-text {
+    color: #547c69;
+    font-size: 11px;
+    font-weight: bold;
+    margin-top: 35px;
+}
+
+
+/* ==================================
+   5. HERO ILLUSTRATION
+================================== */
+
+.hero-visual {
+    position: relative;
+    min-height: 340px;
+    display: grid;
+    place-items: center;
+}
+
+.visual-circle {
+    position: absolute;
+    width: 320px;
+    height: 320px;
+    background: #e1eae3;
+    border-radius: 50%;
+}
+
+.dashboard-card {
+    position: relative;
+    width: 90%;
+    background: white;
+    padding: 18px;
+    border-radius: 10px;
+    box-shadow: 0 20px 50px #102d4220;
+    animation: floating 5s infinite ease-in-out;
+}
+
+.dashboard-heading {
+    display: flex;
+    justify-content: space-between;
+    font-size: 9px;
+    font-weight: bold;
+    color: var(--grey);
+}
+
+.online {
+    color: #368667;
+}
+
+.city-art {
+    height: 210px;
+    background: linear-gradient(#e6eff0, #f3eee1);
+    position: relative;
+    overflow: hidden;
+    margin: 16px 0;
+    border-radius: 5px;
+}
+
+.sun {
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #efbd7a;
+    right: 45px;
+    top: 30px;
+}
+
+.building {
+    position: absolute;
+    bottom: 28px;
+    width: 70px;
+    background: #789b91;
+    border: 4px solid #668b80;
+    border-bottom: none;
+}
+
+.building-one {
+    height: 90px;
+    left: 35px;
+}
+
+.building-two {
+    height: 130px;
+    left: 120px;
+    width: 85px;
+    background: #668a81;
+}
+
+.building-three {
+    height: 75px;
+    left: 225px;
+}
+
+.road {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 30px;
+    background: #c8caba;
+}
+
+.dashboard-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dashboard-footer small {
+    color: var(--grey);
+    font-size: 9px;
+}
+
+.dashboard-footer h3 {
+    font-size: 15px;
+    margin-top: 5px;
+    color: var(--navy);
+}
+
+.arrow-circle {
+    background: #f8eee4;
+    color: var(--orange);
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.floating-card {
+    position: absolute;
+    right: -5px;
+    top: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 7px;
+    box-shadow: 0 10px 30px #102d4220;
+    color: #357d61;
+    font-size: 11px;
+    font-weight: bold;
+    animation: floating 4s infinite ease-in-out;
+}
+
+
+/* ==================================
+   6. HIGHLIGHTS
+================================== */
+
+.highlights {
+    padding: 27px 0;
+    border-bottom: 1px solid #e8ece9;
+}
+
+.highlight-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.highlight-grid > div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.highlight-grid > div > span {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    background: #edf3ef;
+    border-radius: 9px;
+    color: #50806d;
+    font-size: 20px;
+}
+
+.highlight-grid strong,
+.highlight-grid small {
+    display: block;
+}
+
+.highlight-grid strong {
+    font-size: 11px;
+}
+
+.highlight-grid small {
+    font-size: 9px;
+    color: var(--grey);
+    margin-top: 4px;
+}
+
+
+/* ==================================
+   7. SERVICES
+================================== */
+
+.section {
+    padding: 85px 0;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.section-heading h2,
+.tracking-info h2 {
+    font-size: 40px;
+    line-height: 1.2;
+    margin: 15px 0;
+    color: var(--navy);
+}
+
+.section-heading p {
+    font-size: 12px;
+    color: var(--grey);
+    max-width: 420px;
+    line-height: 1.8;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.service-card {
+    padding: 25px;
+    border: 1px solid #e5ebe8;
+    border-radius: 7px;
+    transition: 0.3s;
+    background: white;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px #102d4212;
+    border-color: #b7cfc0;
+}
+
+.service-icon {
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    background: #edf3ef;
+    border-radius: 10px;
+    color: #477a65;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    color: var(--navy);
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    color: var(--grey);
+    font-size: 11px;
+    line-height: 1.8;
+    min-height: 40px;
+    margin-bottom: 17px;
+}
+
+.service-card button {
+    border: none;
+    background: none;
+    color: #39785f;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+
+/* ==================================
+   8. COMPLAINT FORM SECTION
+================================== */
+
+.complaint-section {
+    background: var(--navy);
+    padding: 85px 0;
+}
+
+.complaint-layout {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.light {
+    color: #b3c6bd;
+}
+
+.complaint-info h2 {
+    color: white;
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.complaint-info > p {
+    color: #bac7cc;
+}
+
+.steps {
+    margin-top: 35px;
+}
+
+.steps > div {
+    display: flex;
+    gap: 17px;
+    padding: 15px 0;
+    border-bottom: 1px solid #ffffff20;
+}
+
+.steps > div > span {
+    color: var(--orange);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.steps strong,
+.steps small {
+    display: block;
+}
+
+.steps strong {
+    color: white;
+    font-size: 12px;
+}
+
+.steps small {
+    color: #aebdc2;
+    font-size: 10px;
+    margin-top: 6px;
+}
+
+.form-card {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.form-card h3 {
+    font-size: 24px;
+    color: var(--navy);
+    margin: 10px 0 24px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    color: #536a76;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #dfe7e3;
+    border-radius: 4px;
+    font-size: 11px;
+    outline: none;
+    font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #518c70;
+    box-shadow: 0 0 0 3px #518c7015;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    width: 100%;
+}
+
+.form-note {
+    color: #8a999a;
+    font-size: 9px;
+    margin-top: 14px;
+    text-align: center;
+}
+
+#formMessage {
+    color: #267b5a;
+    font-size: 11px;
+    line-height: 1.7;
+    margin-top: 12px;
+    overflow-wrap: anywhere;
+}
+
+
+/* ==================================
+   9. TRACKING SECTION
+================================== */
+
+.tracking-section {
+    background: #f5f7f5;
+}
+
+.tracking-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.tracking-info > p {
+    margin-bottom: 20px;
+}
+
+.track-form {
+    display: flex;
+    max-width: 400px;
+    background: white;
+    padding: 5px;
+    border: 1px solid #e1e8e3;
+    border-radius: 5px;
+}
+
+.track-form input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 10px;
+    min-width: 0;
+}
+
+.track-form button {
+    width: 42px;
+    border: none;
+    background: var(--navy);
+    color: white;
+    font-size: 20px;
+    border-radius: 4px;
+}
+
+.sample-text {
+    margin-top: 12px;
+    font-size: 10px;
+    color: var(--grey);
+}
+
+.sample-text button {
+    background: none;
+    border: none;
+    color: #39836a;
+    text-decoration: underline;
+}
+
+#trackResult {
+    max-width: 400px;
+    margin-top: 15px;
+}
+
+.result-card {
+    background: white;
+    padding: 18px;
+    border: 1px solid #dce8df;
+    border-radius: 6px;
+    font-size: 11px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.result-card strong {
+    color: var(--navy);
+}
+
+.result-card p {
+    margin-top: 8px;
+    color: var(--grey);
+}
+
+.status-label {
+    display: inline-block;
+    background: #eaf4ec;
+    color: #32815e;
+    padding: 4px 9px;
+    border-radius: 20px;
+    font-size: 9px;
+    margin-bottom: 10px;
+}
+
+.escalate-btn {
+    background: var(--navy);
+    color: white;
+    padding: 10px 13px;
+    border: none;
+    border-radius: 4px;
+    font-size: 10px;
+    margin-top: 12px;
+}
+
+.timeline-card {
+    background: white;
+    padding: 30px;
+    border: 1px solid #e6ece8;
+    border-radius: 8px;
+}
+
+.timeline-card h3 {
+    color: var(--navy);
+    font-size: 22px;
+    margin: 15px 0 8px;
+}
+
+.timeline-card > p {
+    color: var(--grey);
+    font-size: 10px;
+}
+
+.timeline {
+    border-left: 1px solid #dce5de;
+    margin: 25px 0 10px 8px;
+    padding-left: 25px;
+}
+
+.timeline-item {
+    position: relative;
+    padding-bottom: 25px;
+}
+
+.timeline-item > span {
+    position: absolute;
+    left: -34px;
+    top: 0;
+    width: 18px;
+    height: 18px;
+    background: white;
+    border: 1px solid #bdcfc3;
+    border-radius: 50%;
+    color: #53816a;
+    display: grid;
+    place-items: center;
+    font-size: 9px;
+}
+
+.timeline-item.completed > span {
+    background: #e7f2e9;
+    border-color: #b5d1bd;
+}
+
+.timeline-item strong,
+.timeline-item small {
+    display: block;
+}
+
+.timeline-item strong {
+    font-size: 11px;
+    color: #365263;
+}
+
+.timeline-item small {
+    font-size: 9px;
+    color: var(--grey);
+    margin-top: 5px;
+}
+
+.notice {
+    background: #f1f5f0;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 9px;
+    line-height: 1.7;
+    color: #71847a;
+}
+
+
+/* ==================================
+   10. CALL TO ACTION
+================================== */
+
+.cta {
+    background: #e9f0eb;
+    padding: 38px 0;
+}
+
+.cta-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.cta-content span {
+    color: #698476;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+.cta-content h2 {
+    color: var(--navy);
+    font-size: 23px;
+    margin-top: 8px;
+}
+
+.light-btn {
+    background: white;
+    padding: 14px 20px;
+    border-radius: 5px;
+    color: var(--navy);
+    font-size: 11px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.light-btn:hover {
+    transform: translateY(-3px);
+}
+
+
+/* ==================================
+   11. FOOTER
+================================== */
+
+footer {
+    background: #0c2638;
+    color: white;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 30px 0;
+}
+
+.footer-logo strong,
+.footer-logo small {
+    display: block;
+}
+
+.footer-logo strong {
+    font-size: 22px;
+}
+
+.footer-logo small {
+    font-size: 9px;
+    color: #a7b7bd;
+    margin-top: 5px;
+}
+
+.footer-content p,
+.footer-content > span {
+    font-size: 10px;
+    color: #a7b7bd;
+}
+
+
+/* ==================================
+   12. ANIMATIONS
+================================== */
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+
+/* ==================================
+   13. RESPONSIVE DESIGN
+================================== */
+
+@media (max-width: 850px) {
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .complaint-layout {
+        gap: 30px;
+    }
+
+    .tracking-layout {
+        gap: 30px;
+    }
+
+    nav {
+        gap: 13px;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .topbar-inner {
+        font-size: 9px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 78px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 22px;
+        flex-direction: column;
+        align-items: flex-start;
+        box-shadow: 0 10px 20px #102d4215;
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+    .hero {
+        padding: 55px 0;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero-visual {
+        min-height: 300px;
+    }
+
+    .highlight-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .service-card {
+        padding: 17px;
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+
+    .section-heading h2,
+    .tracking-info h2 {
+        font-size: 34px;
+    }
+
+    .complaint-layout,
+    .tracking-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .complaint-section {
+        padding: 60px 0;
+    }
+
+    .complaint-info h2 {
+        font-size: 36px;
+    }
+
+    .form-card {
+        padding: 22px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .cta-content,
+    .footer-content {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+    }
+
+    .dashboard-card {
+        width: 95%;
+    }
+
+}
